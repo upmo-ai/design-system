@@ -2,6 +2,12 @@
 
 Release notes for the six @upmo-ai packages, which share one version. Each section is generated from the conventional commits in that release.
 
+## 2.1.0 (2026-12-21)
+
+### Features
+
+- **brands:** add Nebius mark and Vertex, Mantle aliases (UPM-508) ([a98cc17](https://github.com/upmo-ai/design-system/commit/a98cc17d11ff7ee461bbb304d37ab10624fe5003))
+
 ## 2.0.0 (2026-11-25)
 
 ### Breaking changes
