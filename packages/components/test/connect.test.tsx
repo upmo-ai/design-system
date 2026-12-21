@@ -47,6 +47,14 @@ describe('BrandMark', () => {
     expect(html('nebius')).not.toBe(html('totally-unknown'));
   });
 
+  it('renders the Z.AI mark, not the server fallback', () => {
+    const provider = (brand: string) => renderThemed(<BrandMark brand={brand} kind="provider" />).container.innerHTML;
+    expect(marks.zai).toBeTruthy();
+    expect(provider('zai')).toContain(marks.zai!.slice(0, 40));
+    expect(provider('zai')).not.toBe(provider('totally-unknown'));
+    expect(provider('zai')).not.toContain('tabler-icon-server');
+  });
+
   it('looks aliases up case-insensitively, like ids', () => {
     expect(html('Google-Drive')).toBe(html('googledrive'));
     expect(html('  GEMINI ')).toBe(html('googlegemini'));

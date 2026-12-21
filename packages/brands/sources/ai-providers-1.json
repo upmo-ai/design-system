@@ -86,5 +86,13 @@
     "official": "https://nebius.com/media-kit",
     "variant": "color",
     "notes": "Official square N favicon. Width and height dropped, aria-hidden added, ids prefixed for inline use."
+  },
+  "zai": {
+    "name": "Z.AI",
+    "kind": "provider",
+    "source": "https://raw.githubusercontent.com/lobehub/lobe-icons/master/packages/static-svg/icons/zai.svg",
+    "official": "https://z.ai/",
+    "variant": "mono",
+    "notes": "Square Z mark. Official Z.AI SVG files use style tags that checkMark rejects, so the lobe-icons mirror was used. Width, height, style and title dropped; aria-hidden added."
   }
 }
