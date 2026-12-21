@@ -2,6 +2,12 @@
 
 Release notes for the six @upmo-ai packages, which share one version. Each section is generated from the conventional commits in that release.
 
+## 2.2.0 (2026-12-21)
+
+### Features
+
+- **brands:** add z.ai mark (UPM-511) ([dc07f5f](https://github.com/upmo-ai/design-system/commit/dc07f5f2fa934db9077b9a7d587753e6defe3c01))
+
 ## 2.1.0 (2026-12-21)
 
 ### Features
