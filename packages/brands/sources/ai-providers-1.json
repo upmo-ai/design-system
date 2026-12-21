@@ -78,5 +78,13 @@
     "official": "https://ollama.com/",
     "variant": "mono",
     "notes": "Llama head. ollama.com serves only PNG icons, so the lobe-icons mirror was used."
+  },
+  "nebius": {
+    "name": "Nebius",
+    "kind": "provider",
+    "source": "https://nebius.com/favicon/favicon.svg",
+    "official": "https://nebius.com/media-kit",
+    "variant": "color",
+    "notes": "Official square N favicon. Width and height dropped, aria-hidden added, ids prefixed for inline use."
   }
 }

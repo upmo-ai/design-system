@@ -5,5 +5,7 @@
   "google-docs": "googledocs",
   "google-drive": "googledrive",
   "google-sheets": "googlesheets",
-  "microsoft-teams": "microsoftteams"
+  "microsoft-teams": "microsoftteams",
+  "vertex": "vertexai",
+  "bedrock-mantle": "bedrock"
 }

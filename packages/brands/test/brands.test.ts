@@ -143,7 +143,7 @@ describe('the shipped marks', () => {
     expect(Object.keys(sources).filter((id) => !ids.has(id))).toEqual([]);
   });
 
-  it('ships aliases for gemini, google-calendar and google-drive, each pointing at a mark', () => {
+  it('ships aliases for gemini, google-calendar, google-drive, vertex and bedrock-mantle, each pointing at a mark', () => {
     const aliases: Record<string, string> = JSON.parse(readFileSync(new URL('aliases.json', root), 'utf8'));
     const ids = files.map((f) => f.replace(/\.svg$/, ''));
     expect(checkAliases(aliases, ids)).toEqual([]);
@@ -151,6 +151,8 @@ describe('the shipped marks', () => {
       gemini: 'googlegemini',
       'google-calendar': 'googlecalendar',
       'google-drive': 'googledrive',
+      vertex: 'vertexai',
+      'bedrock-mantle': 'bedrock',
     });
   });
 });
