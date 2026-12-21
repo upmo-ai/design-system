@@ -32,11 +32,19 @@ describe('BrandMark', () => {
     ['google-drive', 'googledrive'],
     ['google-sheets', 'googlesheets'],
     ['microsoft-teams', 'microsoftteams'],
+    ['vertex', 'vertexai'],
+    ['bedrock-mantle', 'bedrock'],
   ])('resolves the id "%s" to the %s mark', (alias, id) => {
     expect(marks[id]).toBeTruthy();
     expect(html(alias)).toBe(html(id));
     // It is the real mark, not the plug fallback.
     expect(html(alias)).toContain(marks[id]!.slice(0, 40));
+  });
+
+  it('renders the Nebius mark, not the fallback', () => {
+    expect(marks.nebius).toBeTruthy();
+    expect(html('nebius')).toContain(marks.nebius!.slice(0, 40));
+    expect(html('nebius')).not.toBe(html('totally-unknown'));
   });
 
   it('looks aliases up case-insensitively, like ids', () => {
