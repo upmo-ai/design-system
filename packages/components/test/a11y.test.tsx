@@ -28,6 +28,7 @@ import {
   SideNav,
   NavSection,
   NavItem,
+  LoadError,
   StatusAlert,
   Wordmark,
 } from '../src/index.ts';
@@ -172,6 +173,7 @@ const cases: [string, ReactElement][] = [
       Anthropic answered 401.
     </StatusAlert>,
   ],
+  ['LoadError', <LoadError onRetry={() => {}}>Agents could not be loaded.</LoadError>],
   ['Wordmark', <Wordmark />],
   ['DateInput', <DateInput label="Expiry" optional description="Europe/London" />],
   ['DateInput with an error', <DateInput label="Expiry" error="Pick a date within the next year." />],

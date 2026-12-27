@@ -45,6 +45,12 @@ describe('styles.css control heights', () => {
   });
 });
 
+describe('styles.css dimmed text', () => {
+  it('never dims finished checklist steps: ink-muted under opacity falls below 4.5:1', () => {
+    expect(css).not.toMatch(/\.upmo-checklist__item--done[^{]*\{[^}]*opacity/);
+  });
+});
+
 describe('styles.css date calendar', () => {
   it('paints weekend days with the danger token, not Mantine red', () => {
     expect(rule(".upmo-date-input__day[data-weekend]:not([data-selected])")).toContain('color: var(--danger)');

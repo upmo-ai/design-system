@@ -230,6 +230,20 @@ Critical alerts use `role="alert"` and are announced at once; the others use
 </StatusAlert>
 ```
 
+## LoadError
+
+Stands where data would be when it could not be loaded: what failed, in plain
+words, and a "Try again" button. It is a critical `StatusAlert`, so it is
+announced at once. Say what the person was waiting for ("Agents could not be
+loaded."), never a status code. Keep it mounted with `retrying` while the retry
+runs.
+
+```tsx
+<LoadError onRetry={() => void agents.refetch()} retrying={agents.isFetching}>
+  Agents could not be loaded.
+</LoadError>
+```
+
 ## PageHeader and PageShell
 
 `PageHeader` is the title (h1) plus an optional description on the left, and

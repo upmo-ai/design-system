@@ -84,6 +84,7 @@ export {
 } from './AppFrame/SideNav.tsx';
 export { Wordmark, type WordmarkProps } from './Wordmark/Wordmark.tsx';
 export { StatusAlert, type StatusAlertProps, type StatusAlertTone } from './StatusAlert/StatusAlert.tsx';
+export { LoadError, type LoadErrorProps } from './LoadError/LoadError.tsx';
 export { Dialog, type DialogProps } from './Dialog/Dialog.tsx';
 export { ConfirmDialog, type ConfirmDialogProps } from './Dialog/ConfirmDialog.tsx';
 

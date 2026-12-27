@@ -328,6 +328,11 @@
 .upmo-empty-state {
   box-sizing: border-box;
 }
+/* Short titles wrap into even lines, so no line ends on a single word. */
+.upmo-empty-state .mantine-Title-root,
+.mantine-Modal-title {
+  text-wrap: balance;
+}
 .upmo-empty-state--first-run {
   border: 1px dashed var(--border-strong);
   border-radius: var(--radius-lg);
@@ -1916,9 +1921,6 @@ button.upmo-liveness:hover {
   padding: var(--space-2);
   border-radius: var(--radius-sm);
 }
-.upmo-checklist__item--done {
-  opacity: 0.7;
-}
 .upmo-checklist__mark {
   display: inline-flex;
   align-items: center;
@@ -2861,6 +2863,44 @@ button.upmo-liveness:hover {
    write their duration inline, so only !important can zero them here. */
 :root[data-reduced-motion='reduce'] [class*='mantine-'] {
   transition-duration: 0ms !important;
+}
+
+/* ---------------------------------------------------------------------------
+   Touch targets: on a coarse pointer every small control answers a tap across
+   --control-touch. Buttons keep their drawn size and grow an invisible hit area,
+   so toolbars do not shift. Stacked rows have no free space around them, so they
+   grow for real.
+--------------------------------------------------------------------------- */
+@media (pointer: coarse) {
+  /* Mantine clips both, which would cut the hit area off. */
+  .mantine-Button-root,
+  .mantine-ActionIcon-root {
+    overflow: visible;
+  }
+  .upmo-eventstream__jump,
+  button.upmo-liveness {
+    position: relative;
+  }
+  .mantine-Button-root::after,
+  .mantine-ActionIcon-root::after,
+  .mantine-CloseButton-root::after,
+  .upmo-eventstream__jump::after,
+  .upmo-chat-thread__jump::after,
+  .upmo-tour__close::after,
+  button.upmo-liveness::after {
+    content: '';
+    position: absolute;
+    inset: 50% auto auto 50%;
+    width: max(100%, var(--control-touch));
+    height: max(100%, var(--control-touch));
+    transform: translate(-50%, -50%);
+  }
+  .upmo-nav-item,
+  .mantine-Menu-item,
+  [data-combobox-option] {
+    min-height: var(--control-touch);
+    align-content: center;
+  }
 }
 
 /* ---------------------------------------------------------------------------
