@@ -2,6 +2,12 @@
 
 Release notes for the six @upmo-ai packages, which share one version. Each section is generated from the conventional commits in that release.
 
+## 2.3.0 (2026-12-27)
+
+### Features
+
+- **components:** add LoadError and 40px touch targets (#21) ([0952418](https://github.com/upmo-ai/design-system/commit/095241836266ac19d67b42823f951f8b872eb056))
+
 ## 2.2.0 (2026-12-21)
 
 ### Features
